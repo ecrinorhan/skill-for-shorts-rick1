@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+# made by scripts/install.py (rebuild with it)
+.venv/
+/models/
+# build-only notes and scratch renders of the merge
+/.dev/
+# generated media in project folders (rebuild with the scripts)
+/examples/**/*.wav
+/examples/**/*.mp4
+/examples/**/frames/
+/examples/**/stills/
+/examples/**/mix_report.json
+# optional Kenney models you add yourself (CC0, but large)
+/assets/kenney/*.glb
+
+node_modules/

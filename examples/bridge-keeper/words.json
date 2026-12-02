@@ -1,0 +1,1400 @@
+[
+ {
+  "text": "He",
+  "start": 0.1,
+  "end": 0.16,
+  "sentence": 0
+ },
+ {
+  "text": "stopped",
+  "start": 0.22,
+  "end": 0.5,
+  "sentence": 0
+ },
+ {
+  "text": "an",
+  "start": 0.56,
+  "end": 0.6,
+  "sentence": 0
+ },
+ {
+  "text": "army",
+  "start": 0.76,
+  "end": 0.98,
+  "sentence": 0
+ },
+ {
+  "text": "at",
+  "start": 1.06,
+  "end": 1.1,
+  "sentence": 0
+ },
+ {
+  "text": "his",
+  "start": 1.16,
+  "end": 1.26,
+  "sentence": 0
+ },
+ {
+  "text": "bridge",
+  "start": 1.32,
+  "end": 1.64,
+  "sentence": 0
+ },
+ {
+  "text": "and",
+  "start": 1.82,
+  "end": 1.9,
+  "sentence": 0
+ },
+ {
+  "text": "ordered",
+  "start": 2.0,
+  "end": 2.221,
+  "sentence": 0
+ },
+ {
+  "text": "every",
+  "start": 2.361,
+  "end": 2.541,
+  "sentence": 0
+ },
+ {
+  "text": "soldier",
+  "start": 2.641,
+  "end": 3.001,
+  "sentence": 0
+ },
+ {
+  "text": "to",
+  "start": 3.081,
+  "end": 3.161,
+  "sentence": 0
+ },
+ {
+  "text": "walk",
+  "start": 3.221,
+  "end": 3.401,
+  "sentence": 0
+ },
+ {
+  "text": "out",
+  "start": 3.501,
+  "end": 3.561,
+  "sentence": 0
+ },
+ {
+  "text": "of",
+  "start": 3.581,
+  "end": 3.621,
+  "sentence": 0
+ },
+ {
+  "text": "step.",
+  "start": 3.661,
+  "end": 3.861,
+  "sentence": 0
+ },
+ {
+  "text": "You",
+  "start": 4.041,
+  "end": 4.121,
+  "sentence": 1
+ },
+ {
+  "text": "see,",
+  "start": 4.221,
+  "end": 4.381,
+  "sentence": 1
+ },
+ {
+  "text": "he's",
+  "start": 4.621,
+  "end": 4.801,
+  "sentence": 1
+ },
+ {
+  "text": "the",
+  "start": 4.841,
+  "end": 4.921,
+  "sentence": 1
+ },
+ {
+  "text": "bridge",
+  "start": 4.961,
+  "end": 5.181,
+  "sentence": 1
+ },
+ {
+  "text": "keeper,",
+  "start": 5.261,
+  "end": 5.561,
+  "sentence": 1
+ },
+ {
+  "text": "and",
+  "start": 5.721,
+  "end": 5.801,
+  "sentence": 1
+ },
+ {
+  "text": "this",
+  "start": 5.841,
+  "end": 5.961,
+  "sentence": 1
+ },
+ {
+  "text": "bridge",
+  "start": 6.081,
+  "end": 6.401,
+  "sentence": 1
+ },
+ {
+  "text": "is",
+  "start": 6.522,
+  "end": 6.582,
+  "sentence": 1
+ },
+ {
+  "text": "the",
+  "start": 6.622,
+  "end": 6.702,
+  "sentence": 1
+ },
+ {
+  "text": "only",
+  "start": 6.882,
+  "end": 7.062,
+  "sentence": 1
+ },
+ {
+  "text": "way",
+  "start": 7.142,
+  "end": 7.282,
+  "sentence": 1
+ },
+ {
+  "text": "across",
+  "start": 7.362,
+  "end": 7.662,
+  "sentence": 1
+ },
+ {
+  "text": "the",
+  "start": 7.702,
+  "end": 7.782,
+  "sentence": 1
+ },
+ {
+  "text": "river",
+  "start": 7.822,
+  "end": 8.042,
+  "sentence": 1
+ },
+ {
+  "text": "for",
+  "start": 8.142,
+  "end": 8.222,
+  "sentence": 1
+ },
+ {
+  "text": "fifty",
+  "start": 8.302,
+  "end": 8.562,
+  "sentence": 1
+ },
+ {
+  "text": "miles.",
+  "start": 8.622,
+  "end": 8.982,
+  "sentence": 1
+ },
+ {
+  "text": "It",
+  "start": 9.202,
+  "end": 9.242,
+  "sentence": 2
+ },
+ {
+  "text": "hangs",
+  "start": 9.302,
+  "end": 9.582,
+  "sentence": 2
+ },
+ {
+  "text": "from",
+  "start": 9.642,
+  "end": 9.762,
+  "sentence": 2
+ },
+ {
+  "text": "iron",
+  "start": 9.942,
+  "end": 10.102,
+  "sentence": 2
+ },
+ {
+  "text": "chains,",
+  "start": 10.202,
+  "end": 10.522,
+  "sentence": 2
+ },
+ {
+  "text": "and",
+  "start": 10.702,
+  "end": 10.763,
+  "sentence": 2
+ },
+ {
+  "text": "he",
+  "start": 10.823,
+  "end": 10.883,
+  "sentence": 2
+ },
+ {
+  "text": "oils",
+  "start": 11.003,
+  "end": 11.203,
+  "sentence": 2
+ },
+ {
+  "text": "every",
+  "start": 11.383,
+  "end": 11.563,
+  "sentence": 2
+ },
+ {
+  "text": "link",
+  "start": 11.623,
+  "end": 11.763,
+  "sentence": 2
+ },
+ {
+  "text": "by",
+  "start": 11.843,
+  "end": 11.963,
+  "sentence": 2
+ },
+ {
+  "text": "hand.",
+  "start": 12.043,
+  "end": 12.323,
+  "sentence": 2
+ },
+ {
+  "text": "So",
+  "start": 12.523,
+  "end": 12.603,
+  "sentence": 3
+ },
+ {
+  "text": "when",
+  "start": 12.643,
+  "end": 12.763,
+  "sentence": 3
+ },
+ {
+  "text": "six",
+  "start": 12.883,
+  "end": 13.003,
+  "sentence": 3
+ },
+ {
+  "text": "hundred",
+  "start": 13.123,
+  "end": 13.343,
+  "sentence": 3
+ },
+ {
+  "text": "soldiers",
+  "start": 13.423,
+  "end": 13.923,
+  "sentence": 3
+ },
+ {
+  "text": "show",
+  "start": 14.103,
+  "end": 14.243,
+  "sentence": 3
+ },
+ {
+  "text": "up",
+  "start": 14.343,
+  "end": 14.403,
+  "sentence": 3
+ },
+ {
+  "text": "marching",
+  "start": 14.523,
+  "end": 14.923,
+  "sentence": 3
+ },
+ {
+  "text": "in",
+  "start": 15.003,
+  "end": 15.043,
+  "sentence": 3
+ },
+ {
+  "text": "perfect",
+  "start": 15.164,
+  "end": 15.524,
+  "sentence": 3
+ },
+ {
+  "text": "rows,",
+  "start": 15.604,
+  "end": 15.924,
+  "sentence": 3
+ },
+ {
+  "text": "he",
+  "start": 16.104,
+  "end": 16.184,
+  "sentence": 3
+ },
+ {
+  "text": "plants",
+  "start": 16.244,
+  "end": 16.484,
+  "sentence": 3
+ },
+ {
+  "text": "himself",
+  "start": 16.544,
+  "end": 16.884,
+  "sentence": 3
+ },
+ {
+  "text": "in",
+  "start": 17.004,
+  "end": 17.044,
+  "sentence": 3
+ },
+ {
+  "text": "the",
+  "start": 17.084,
+  "end": 17.144,
+  "sentence": 3
+ },
+ {
+  "text": "middle",
+  "start": 17.184,
+  "end": 17.384,
+  "sentence": 3
+ },
+ {
+  "text": "of",
+  "start": 17.424,
+  "end": 17.464,
+  "sentence": 3
+ },
+ {
+  "text": "the",
+  "start": 17.484,
+  "end": 17.564,
+  "sentence": 3
+ },
+ {
+  "text": "road.",
+  "start": 17.604,
+  "end": 17.844,
+  "sentence": 3
+ },
+ {
+  "text": "The",
+  "start": 18.004,
+  "end": 18.084,
+  "sentence": 4
+ },
+ {
+  "text": "colonel",
+  "start": 18.144,
+  "end": 18.404,
+  "sentence": 4
+ },
+ {
+  "text": "glares",
+  "start": 18.484,
+  "end": 18.764,
+  "sentence": 4
+ },
+ {
+  "text": "down",
+  "start": 18.824,
+  "end": 19.004,
+  "sentence": 4
+ },
+ {
+  "text": "from",
+  "start": 19.064,
+  "end": 19.184,
+  "sentence": 4
+ },
+ {
+  "text": "his",
+  "start": 19.224,
+  "end": 19.324,
+  "sentence": 4
+ },
+ {
+  "text": "horse.",
+  "start": 19.364,
+  "end": 19.625,
+  "sentence": 4
+ },
+ {
+  "text": "My",
+  "start": 19.845,
+  "end": 19.925,
+  "sentence": 5
+ },
+ {
+  "text": "men",
+  "start": 20.025,
+  "end": 20.165,
+  "sentence": 5
+ },
+ {
+  "text": "march",
+  "start": 20.245,
+  "end": 20.465,
+  "sentence": 5
+ },
+ {
+  "text": "in",
+  "start": 20.545,
+  "end": 20.585,
+  "sentence": 5
+ },
+ {
+  "text": "step,",
+  "start": 20.685,
+  "end": 20.885,
+  "sentence": 5
+ },
+ {
+  "text": "or",
+  "start": 21.085,
+  "end": 21.125,
+  "sentence": 5
+ },
+ {
+  "text": "they",
+  "start": 21.165,
+  "end": 21.265,
+  "sentence": 5
+ },
+ {
+  "text": "don't",
+  "start": 21.305,
+  "end": 21.445,
+  "sentence": 5
+ },
+ {
+  "text": "march!",
+  "start": 21.485,
+  "end": 21.745,
+  "sentence": 5
+ },
+ {
+  "text": "But",
+  "start": 21.965,
+  "end": 22.045,
+  "sentence": 6
+ },
+ {
+  "text": "the",
+  "start": 22.085,
+  "end": 22.145,
+  "sentence": 6
+ },
+ {
+  "text": "keeper",
+  "start": 22.205,
+  "end": 22.485,
+  "sentence": 6
+ },
+ {
+  "text": "won't",
+  "start": 22.565,
+  "end": 22.745,
+  "sentence": 6
+ },
+ {
+  "text": "move.",
+  "start": 22.805,
+  "end": 23.085,
+  "sentence": 6
+ },
+ {
+  "text": "Walk",
+  "start": 23.325,
+  "end": 23.485,
+  "sentence": 7
+ },
+ {
+  "text": "across",
+  "start": 23.565,
+  "end": 23.906,
+  "sentence": 7
+ },
+ {
+  "text": "like",
+  "start": 23.966,
+  "end": 24.086,
+  "sentence": 7
+ },
+ {
+  "text": "you're",
+  "start": 24.106,
+  "end": 24.246,
+  "sentence": 7
+ },
+ {
+  "text": "late",
+  "start": 24.266,
+  "end": 24.426,
+  "sentence": 7
+ },
+ {
+  "text": "for",
+  "start": 24.466,
+  "end": 24.566,
+  "sentence": 7
+ },
+ {
+  "text": "dinner,",
+  "start": 24.606,
+  "end": 24.846,
+  "sentence": 7
+ },
+ {
+  "text": "or",
+  "start": 25.026,
+  "end": 25.106,
+  "sentence": 7
+ },
+ {
+  "text": "swim.",
+  "start": 25.186,
+  "end": 25.426,
+  "sentence": 7
+ },
+ {
+  "text": "So",
+  "start": 25.666,
+  "end": 25.746,
+  "sentence": 8
+ },
+ {
+  "text": "the",
+  "start": 25.786,
+  "end": 25.866,
+  "sentence": 8
+ },
+ {
+  "text": "colonel",
+  "start": 25.906,
+  "end": 26.166,
+  "sentence": 8
+ },
+ {
+  "text": "laughs",
+  "start": 26.246,
+  "end": 26.566,
+  "sentence": 8
+ },
+ {
+  "text": "and",
+  "start": 26.726,
+  "end": 26.826,
+  "sentence": 8
+ },
+ {
+  "text": "orders",
+  "start": 26.946,
+  "end": 27.186,
+  "sentence": 8
+ },
+ {
+  "text": "the",
+  "start": 27.226,
+  "end": 27.306,
+  "sentence": 8
+ },
+ {
+  "text": "drums",
+  "start": 27.346,
+  "end": 27.666,
+  "sentence": 8
+ },
+ {
+  "text": "even",
+  "start": 27.806,
+  "end": 27.987,
+  "sentence": 8
+ },
+ {
+  "text": "louder.",
+  "start": 28.047,
+  "end": 28.347,
+  "sentence": 8
+ },
+ {
+  "text": "Six",
+  "start": 28.567,
+  "end": 28.687,
+  "sentence": 9
+ },
+ {
+  "text": "hundred",
+  "start": 28.787,
+  "end": 29.067,
+  "sentence": 9
+ },
+ {
+  "text": "boots",
+  "start": 29.127,
+  "end": 29.387,
+  "sentence": 9
+ },
+ {
+  "text": "hit",
+  "start": 29.527,
+  "end": 29.647,
+  "sentence": 9
+ },
+ {
+  "text": "the",
+  "start": 29.687,
+  "end": 29.747,
+  "sentence": 9
+ },
+ {
+  "text": "planks",
+  "start": 29.787,
+  "end": 30.087,
+  "sentence": 9
+ },
+ {
+  "text": "at",
+  "start": 30.207,
+  "end": 30.247,
+  "sentence": 9
+ },
+ {
+  "text": "the",
+  "start": 30.287,
+  "end": 30.367,
+  "sentence": 9
+ },
+ {
+  "text": "exact",
+  "start": 30.427,
+  "end": 30.807,
+  "sentence": 9
+ },
+ {
+  "text": "same",
+  "start": 30.927,
+  "end": 31.147,
+  "sentence": 9
+ },
+ {
+  "text": "instant.",
+  "start": 31.247,
+  "end": 31.607,
+  "sentence": 9
+ },
+ {
+  "text": "Halfway",
+  "start": 31.787,
+  "end": 32.107,
+  "sentence": 10
+ },
+ {
+  "text": "across,",
+  "start": 32.187,
+  "end": 32.568,
+  "sentence": 10
+ },
+ {
+  "text": "the",
+  "start": 32.728,
+  "end": 32.828,
+  "sentence": 10
+ },
+ {
+  "text": "keeper's",
+  "start": 32.868,
+  "end": 33.208,
+  "sentence": 10
+ },
+ {
+  "text": "lantern",
+  "start": 33.288,
+  "end": 33.668,
+  "sentence": 10
+ },
+ {
+  "text": "starts",
+  "start": 33.788,
+  "end": 34.008,
+  "sentence": 10
+ },
+ {
+  "text": "swinging",
+  "start": 34.068,
+  "end": 34.368,
+  "sentence": 10
+ },
+ {
+  "text": "on",
+  "start": 34.428,
+  "end": 34.468,
+  "sentence": 10
+ },
+ {
+  "text": "its",
+  "start": 34.528,
+  "end": 34.608,
+  "sentence": 10
+ },
+ {
+  "text": "hook.",
+  "start": 34.628,
+  "end": 34.808,
+  "sentence": 10
+ },
+ {
+  "text": "Then",
+  "start": 35.028,
+  "end": 35.148,
+  "sentence": 11
+ },
+ {
+  "text": "the",
+  "start": 35.188,
+  "end": 35.268,
+  "sentence": 11
+ },
+ {
+  "text": "planks",
+  "start": 35.308,
+  "end": 35.608,
+  "sentence": 11
+ },
+ {
+  "text": "start",
+  "start": 35.648,
+  "end": 35.848,
+  "sentence": 11
+ },
+ {
+  "text": "bouncing.",
+  "start": 35.908,
+  "end": 36.328,
+  "sentence": 11
+ },
+ {
+  "text": "And",
+  "start": 36.508,
+  "end": 36.568,
+  "sentence": 12
+ },
+ {
+  "text": "the",
+  "start": 36.589,
+  "end": 36.669,
+  "sentence": 12
+ },
+ {
+  "text": "colonel's",
+  "start": 36.709,
+  "end": 37.049,
+  "sentence": 12
+ },
+ {
+  "text": "horse",
+  "start": 37.109,
+  "end": 37.409,
+  "sentence": 12
+ },
+ {
+  "text": "refuses",
+  "start": 37.609,
+  "end": 38.089,
+  "sentence": 12
+ },
+ {
+  "text": "to",
+  "start": 38.169,
+  "end": 38.229,
+  "sentence": 12
+ },
+ {
+  "text": "take",
+  "start": 38.289,
+  "end": 38.489,
+  "sentence": 12
+ },
+ {
+  "text": "another",
+  "start": 38.569,
+  "end": 38.829,
+  "sentence": 12
+ },
+ {
+  "text": "step.",
+  "start": 38.889,
+  "end": 39.129,
+  "sentence": 12
+ },
+ {
+  "text": "So",
+  "start": 39.329,
+  "end": 39.409,
+  "sentence": 13
+ },
+ {
+  "text": "how",
+  "start": 39.489,
+  "end": 39.609,
+  "sentence": 13
+ },
+ {
+  "text": "do",
+  "start": 39.709,
+  "end": 39.789,
+  "sentence": 13
+ },
+ {
+  "text": "boots",
+  "start": 39.869,
+  "end": 40.089,
+  "sentence": 13
+ },
+ {
+  "text": "break",
+  "start": 40.149,
+  "end": 40.309,
+  "sentence": 13
+ },
+ {
+  "text": "iron?",
+  "start": 40.509,
+  "end": 40.729,
+  "sentence": 13
+ },
+ {
+  "text": "Well,",
+  "start": 40.93,
+  "end": 41.13,
+  "sentence": 14
+ },
+ {
+  "text": "ever",
+  "start": 41.33,
+  "end": 41.49,
+  "sentence": 14
+ },
+ {
+  "text": "pushed",
+  "start": 41.55,
+  "end": 41.77,
+  "sentence": 14
+ },
+ {
+  "text": "a",
+  "start": 41.81,
+  "end": 41.83,
+  "sentence": 14
+ },
+ {
+  "text": "kid",
+  "start": 41.87,
+  "end": 42.01,
+  "sentence": 14
+ },
+ {
+  "text": "on",
+  "start": 42.07,
+  "end": 42.11,
+  "sentence": 14
+ },
+ {
+  "text": "a",
+  "start": 42.17,
+  "end": 42.19,
+  "sentence": 14
+ },
+ {
+  "text": "swing?",
+  "start": 42.25,
+  "end": 42.51,
+  "sentence": 14
+ },
+ {
+  "text": "One",
+  "start": 42.81,
+  "end": 42.91,
+  "sentence": 15
+ },
+ {
+  "text": "push",
+  "start": 42.97,
+  "end": 43.19,
+  "sentence": 15
+ },
+ {
+  "text": "does",
+  "start": 43.27,
+  "end": 43.41,
+  "sentence": 15
+ },
+ {
+  "text": "nothing,",
+  "start": 43.45,
+  "end": 43.77,
+  "sentence": 15
+ },
+ {
+  "text": "but",
+  "start": 43.89,
+  "end": 43.99,
+  "sentence": 15
+ },
+ {
+  "text": "push",
+  "start": 44.05,
+  "end": 44.25,
+  "sentence": 15
+ },
+ {
+  "text": "at",
+  "start": 44.29,
+  "end": 44.35,
+  "sentence": 15
+ },
+ {
+  "text": "the",
+  "start": 44.39,
+  "end": 44.45,
+  "sentence": 15
+ },
+ {
+  "text": "same",
+  "start": 44.51,
+  "end": 44.73,
+  "sentence": 15
+ },
+ {
+  "text": "moment",
+  "start": 44.81,
+  "end": 45.07,
+  "sentence": 15
+ },
+ {
+  "text": "every",
+  "start": 45.17,
+  "end": 45.351,
+  "sentence": 15
+ },
+ {
+  "text": "time,",
+  "start": 45.431,
+  "end": 45.731,
+  "sentence": 15
+ },
+ {
+  "text": "and",
+  "start": 45.911,
+  "end": 45.991,
+  "sentence": 15
+ },
+ {
+  "text": "she",
+  "start": 46.031,
+  "end": 46.131,
+  "sentence": 15
+ },
+ {
+  "text": "flies.",
+  "start": 46.171,
+  "end": 46.551,
+  "sentence": 15
+ },
+ {
+  "text": "A",
+  "start": 46.811,
+  "end": 46.831,
+  "sentence": 16
+ },
+ {
+  "text": "bridge",
+  "start": 46.891,
+  "end": 47.151,
+  "sentence": 16
+ },
+ {
+  "text": "swings",
+  "start": 47.231,
+  "end": 47.511,
+  "sentence": 16
+ },
+ {
+  "text": "too,",
+  "start": 47.611,
+  "end": 47.771,
+  "sentence": 16
+ },
+ {
+  "text": "and",
+  "start": 48.031,
+  "end": 48.111,
+  "sentence": 16
+ },
+ {
+  "text": "six",
+  "start": 48.191,
+  "end": 48.311,
+  "sentence": 16
+ },
+ {
+  "text": "hundred",
+  "start": 48.411,
+  "end": 48.631,
+  "sentence": 16
+ },
+ {
+  "text": "boots",
+  "start": 48.671,
+  "end": 48.911,
+  "sentence": 16
+ },
+ {
+  "text": "are",
+  "start": 48.951,
+  "end": 49.031,
+  "sentence": 16
+ },
+ {
+  "text": "one",
+  "start": 49.151,
+  "end": 49.251,
+  "sentence": 16
+ },
+ {
+  "text": "giant",
+  "start": 49.351,
+  "end": 49.672,
+  "sentence": 16
+ },
+ {
+  "text": "push,",
+  "start": 49.732,
+  "end": 49.972,
+  "sentence": 16
+ },
+ {
+  "text": "right",
+  "start": 50.232,
+  "end": 50.452,
+  "sentence": 16
+ },
+ {
+  "text": "on",
+  "start": 50.532,
+  "end": 50.592,
+  "sentence": 16
+ },
+ {
+  "text": "the",
+  "start": 50.632,
+  "end": 50.692,
+  "sentence": 16
+ },
+ {
+  "text": "beat.",
+  "start": 50.732,
+  "end": 50.912,
+  "sentence": 16
+ },
+ {
+  "text": "So",
+  "start": 51.112,
+  "end": 51.192,
+  "sentence": 17
+ },
+ {
+  "text": "every",
+  "start": 51.352,
+  "end": 51.532,
+  "sentence": 17
+ },
+ {
+  "text": "step",
+  "start": 51.612,
+  "end": 51.812,
+  "sentence": 17
+ },
+ {
+  "text": "lifts",
+  "start": 51.932,
+  "end": 52.152,
+  "sentence": 17
+ },
+ {
+  "text": "the",
+  "start": 52.232,
+  "end": 52.312,
+  "sentence": 17
+ },
+ {
+  "text": "deck",
+  "start": 52.352,
+  "end": 52.532,
+  "sentence": 17
+ },
+ {
+  "text": "a",
+  "start": 52.612,
+  "end": 52.632,
+  "sentence": 17
+ },
+ {
+  "text": "little",
+  "start": 52.672,
+  "end": 52.832,
+  "sentence": 17
+ },
+ {
+  "text": "higher,",
+  "start": 52.872,
+  "end": 53.132,
+  "sentence": 17
+ },
+ {
+  "text": "until",
+  "start": 53.312,
+  "end": 53.532,
+  "sentence": 17
+ },
+ {
+  "text": "an",
+  "start": 53.592,
+  "end": 53.632,
+  "sentence": 17
+ },
+ {
+  "text": "iron",
+  "start": 53.833,
+  "end": 54.013,
+  "sentence": 17
+ },
+ {
+  "text": "chain",
+  "start": 54.093,
+  "end": 54.353,
+  "sentence": 17
+ },
+ {
+  "text": "as",
+  "start": 54.493,
+  "end": 54.553,
+  "sentence": 17
+ },
+ {
+  "text": "fat",
+  "start": 54.633,
+  "end": 54.813,
+  "sentence": 17
+ },
+ {
+  "text": "as",
+  "start": 54.873,
+  "end": 54.933,
+  "sentence": 17
+ },
+ {
+  "text": "a",
+  "start": 54.993,
+  "end": 55.013,
+  "sentence": 17
+ },
+ {
+  "text": "fence",
+  "start": 55.073,
+  "end": 55.273,
+  "sentence": 17
+ },
+ {
+  "text": "post",
+  "start": 55.353,
+  "end": 55.613,
+  "sentence": 17
+ },
+ {
+  "text": "snaps",
+  "start": 55.833,
+  "end": 56.153,
+  "sentence": 17
+ },
+ {
+  "text": "like",
+  "start": 56.213,
+  "end": 56.333,
+  "sentence": 17
+ },
+ {
+  "text": "a",
+  "start": 56.393,
+  "end": 56.413,
+  "sentence": 17
+ },
+ {
+  "text": "shoelace.",
+  "start": 56.473,
+  "end": 56.873,
+  "sentence": 17
+ },
+ {
+  "text": "And",
+  "start": 57.073,
+  "end": 57.153,
+  "sentence": 18
+ },
+ {
+  "text": "the",
+  "start": 57.173,
+  "end": 57.233,
+  "sentence": 18
+ },
+ {
+  "text": "whole",
+  "start": 57.293,
+  "end": 57.473,
+  "sentence": 18
+ },
+ {
+  "text": "army",
+  "start": 57.573,
+  "end": 57.753,
+  "sentence": 18
+ },
+ {
+  "text": "goes",
+  "start": 57.813,
+  "end": 58.013,
+  "sentence": 18
+ },
+ {
+  "text": "for",
+  "start": 58.053,
+  "end": 58.154,
+  "sentence": 18
+ },
+ {
+  "text": "a",
+  "start": 58.194,
+  "end": 58.214,
+  "sentence": 18
+ },
+ {
+  "text": "swim,",
+  "start": 58.294,
+  "end": 58.554,
+  "sentence": 18
+ },
+ {
+  "text": "drums",
+  "start": 58.774,
+  "end": 59.114,
+  "sentence": 18
+ },
+ {
+  "text": "and",
+  "start": 59.194,
+  "end": 59.274,
+  "sentence": 18
+ },
+ {
+  "text": "all.",
+  "start": 59.374,
+  "end": 59.494,
+  "sentence": 18
+ },
+ {
+  "text": "Which",
+  "start": 59.634,
+  "end": 59.794,
+  "sentence": 19
+ },
+ {
+  "text": "is",
+  "start": 59.854,
+  "end": 59.914,
+  "sentence": 19
+ },
+ {
+  "text": "why",
+  "start": 59.994,
+  "end": 60.134,
+  "sentence": 19
+ },
+ {
+  "text": "soldiers",
+  "start": 60.294,
+  "end": 60.774,
+  "sentence": 19
+ },
+ {
+  "text": "still",
+  "start": 60.954,
+  "end": 61.174,
+  "sentence": 19
+ },
+ {
+  "text": "break",
+  "start": 61.214,
+  "end": 61.374,
+  "sentence": 19
+ },
+ {
+  "text": "step",
+  "start": 61.474,
+  "end": 61.694,
+  "sentence": 19
+ },
+ {
+  "text": "when",
+  "start": 61.754,
+  "end": 61.854,
+  "sentence": 19
+ },
+ {
+  "text": "they",
+  "start": 61.874,
+  "end": 61.974,
+  "sentence": 19
+ },
+ {
+  "text": "cross",
+  "start": 62.014,
+  "end": 62.234,
+  "sentence": 19
+ },
+ {
+  "text": "a",
+  "start": 62.294,
+  "end": 62.314,
+  "sentence": 19
+ },
+ {
+  "text": "bridge.",
+  "start": 62.374,
+  "end": 62.655,
+  "sentence": 19
+ }
+]
